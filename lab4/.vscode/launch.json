@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [{
+    "name": "ЛР4 — просмотр",
+    "type": "coreclr",
+    "request": "launch",
+    "preLaunchTask": "Build Lab4",
+    "program": "${workspaceFolder}/bin/Debug/net10.0-windows/Lab4.dll",
+    "cwd": "${workspaceFolder}",
+    "console": "integratedTerminal"
+  }]
+}

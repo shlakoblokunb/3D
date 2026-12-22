@@ -1,0 +1,19 @@
+{
+  "input": { "file_name": "DepthMap_2.dat" },
+  "output": {
+    "file_name": "results/DepthMap_2.vrml",
+    "format": "vrml",
+    "image": "results/output.bmp"
+  },
+  "reflection_model": {
+    "name": "lambert",
+    "ambient": 0.055,
+    "diffuse": 0.72,
+    "specular": 0.65,
+    "shininess": 48,
+    "roughness": 0.24,
+    "f0": 0.22
+  },
+  "light": { "direction": [-0.55, 0.65, 1.0] },
+  "camera": { "position": [0, 0, 700] }
+}

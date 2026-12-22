@@ -5,6 +5,7 @@
     <UseWindowsForms>true</UseWindowsForms>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <ImplicitUsings>disable</ImplicitUsings>
+    <DefaultItemExcludes>$(DefaultItemExcludes);lab4/**</DefaultItemExcludes>
   </PropertyGroup>
   <ItemGroup>
     <None Update="DepthMap_2.dat" CopyToOutputDirectory="PreserveNewest" />

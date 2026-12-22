@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tasks": [{
+    "label": "Build Lab4",
+    "type": "process",
+    "command": "C:/Program Files/dotnet/dotnet.exe",
+    "args": ["build", "Lab4.csproj"],
+    "problemMatcher": "$msCompile"
+  }]
+}
